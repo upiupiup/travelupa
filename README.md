@@ -1,4 +1,4 @@
-# Travelupa (Individual Peoject PAPB)
+# Travelupa (Individual Project PAPB)
 
 Travelupa adalah aplikasi Android berbasis Jetpack Compose yang dirancang untuk membantu pengguna menyimpan, mengelola, dan merekomendasikan tempat wisata secara sederhana. Aplikasi ini mengintegrasikan penyimpanan data berbasis cloud menggunakan Firebase serta penyimpanan lokal menggunakan Room Database untuk mendukung penggunaan secara offline.
 
